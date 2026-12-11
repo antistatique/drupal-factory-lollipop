@@ -33,6 +33,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ci: remove PhpDeprecationDetector (phpdd) job, tool and docs
 
 ### Fixed
+- test: install the media entity schema before creating media fields
 - fix(ci): use the PHPMD 3 `analyze` command
 - build: allow the symfony/runtime composer plugin required by Drupal 11.4
 - ci: rename the ci.yml workflow to test.yml so GitHub registers it again

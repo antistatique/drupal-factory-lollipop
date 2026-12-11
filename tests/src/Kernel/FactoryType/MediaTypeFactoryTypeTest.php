@@ -41,6 +41,10 @@ class MediaTypeFactoryTypeTest extends EntityKernelTestBase {
   public function setUp(): void {
     parent::setUp();
 
+    // Media field storages can only be created once the media entity schema
+    // is installed (deprecated otherwise since Drupal 11.2).
+    $this->installEntitySchema('media');
+
     $this->mediaTypeFactoryTypeResolver = new MediaTypeFactoryType();
     $this->mediaTypeFactoryTypeResolver->setEntityTypeManager($this->container->get('entity_type.manager'));
   }
