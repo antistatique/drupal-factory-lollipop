@@ -22,11 +22,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs(gitlab-ci): refresh outdated Drupal versions in comments
 - refactor: convert hook_help to an invokable OOP hook class
 - ci(gitlab-ci): strip the PHPUnit attributes for phpstan on previous major
+- ci: test Drupal 11.5 as a stable version
+- build(docker): use Drupal 11.5 as default base image
+- ci: run Upgrade Status on Drupal 11.5
+- ci(gitlab): always run the next minor Drupal version
+- docs(gitlab-ci): refresh outdated Drupal versions in comments
+- ci: stop testing Drupal 11.0 and 11.1, no longer supported by paragraphs
 
 ### Removed
 - ci: remove PhpDeprecationDetector (phpdd) job, tool and docs
 
 ### Fixed
+- test: install the media entity schema before creating media fields
 - fix(ci): use the PHPMD 3 `analyze` command
 - build: allow the symfony/runtime composer plugin required by Drupal 11.4
 - ci: rename the ci.yml workflow to test.yml so GitHub registers it again

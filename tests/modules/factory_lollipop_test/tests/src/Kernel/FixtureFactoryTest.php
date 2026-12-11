@@ -30,9 +30,21 @@ class FixtureFactoryTest extends LollipopKernelTestBase {
     'node',
     'taxonomy',
     'file',
+    'image',
     'media',
     'factory_lollipop_test',
   ];
+
+  /**
+   * {@inheritdoc}
+   */
+  protected function setUp(): void {
+    parent::setUp();
+
+    // Media field storages can only be created once the media entity schema
+    // is installed (deprecated otherwise since Drupal 11.2).
+    $this->installEntitySchema('media');
+  }
 
   /**
    * @covers ::loadAllDefinitions

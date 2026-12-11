@@ -43,6 +43,17 @@ class MediaTypeFactoryTest extends LollipopKernelTestBase {
   ];
 
   /**
+   * {@inheritdoc}
+   */
+  protected function setUp(): void {
+    parent::setUp();
+
+    // Media field storages can only be created once the media entity schema
+    // is installed (deprecated otherwise since Drupal 11.2).
+    $this->installEntitySchema('media');
+  }
+
+  /**
    * Ensure a defined Media Type can be created.
    *
    * @covers \Drupal\factory_lollipop\FixtureFactory::loadDefinitions
