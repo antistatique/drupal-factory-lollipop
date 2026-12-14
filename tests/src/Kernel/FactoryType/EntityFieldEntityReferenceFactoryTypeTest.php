@@ -14,6 +14,7 @@ use Drupal\taxonomy\Entity\Vocabulary;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\CoversMethod;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\Depends;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
@@ -102,6 +103,7 @@ class EntityFieldEntityReferenceFactoryTypeTest extends EntityKernelTestBase {
    * @covers ::create
    * @depends testCreate
    */
+  #[Depends('testCreate')]
   public function testCreateTwiceNode(): void {
     // Create another node type for testing.
     $node_type = NodeType::create(['type' => 'page', 'name' => 'Page']);
@@ -131,6 +133,7 @@ class EntityFieldEntityReferenceFactoryTypeTest extends EntityKernelTestBase {
    * @covers ::create
    * @depends testCreate
    */
+  #[Depends('testCreate')]
   public function testCreateTwiceTaxonomyTerm(): void {
     // Create another Vocabulary for testing.
     $vocabulary = Vocabulary::create(['vid' => 'category', 'name' => 'Category']);

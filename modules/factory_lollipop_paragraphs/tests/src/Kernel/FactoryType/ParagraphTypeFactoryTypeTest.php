@@ -6,6 +6,7 @@ use Drupal\factory_lollipop_paragraphs\FactoryType\ParagraphTypeFactoryType;
 use Drupal\KernelTests\Core\Entity\EntityKernelTestBase;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\CoversMethod;
+use PHPUnit\Framework\Attributes\Depends;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
@@ -64,6 +65,7 @@ class ParagraphTypeFactoryTypeTest extends EntityKernelTestBase {
    * @covers ::create
    * @depends testCreate
    */
+  #[Depends('testCreate')]
   public function testCreateTwice(): void {
     $this->testCreate();
     $paragraph_type_same = $this->paragraphTypeFactoryTypeResolver->create((object) [

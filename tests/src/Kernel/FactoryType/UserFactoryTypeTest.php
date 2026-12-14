@@ -7,6 +7,7 @@ use Drupal\KernelTests\Core\Entity\EntityKernelTestBase;
 use Drupal\user\Entity\Role;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\CoversMethod;
+use PHPUnit\Framework\Attributes\Depends;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
@@ -59,6 +60,7 @@ class UserFactoryTypeTest extends EntityKernelTestBase {
    * @covers ::create
    * @depends testCreate
    */
+  #[Depends('testCreate')]
   public function testCreateTwice(): void {
     $this->testCreate();
     $user = $this->userFactoryTypeResolver->create((object) [
@@ -74,6 +76,7 @@ class UserFactoryTypeTest extends EntityKernelTestBase {
    * @covers ::create
    * @depends testCreate
    */
+  #[Depends('testCreate')]
   public function testCreateAnonymous(): void {
     $this->testCreate();
     $user = $this->userFactoryTypeResolver->create((object) [

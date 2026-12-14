@@ -6,6 +6,7 @@ use Drupal\factory_lollipop\FactoryType\MenuFactoryType;
 use Drupal\KernelTests\Core\Entity\EntityKernelTestBase;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\CoversMethod;
+use PHPUnit\Framework\Attributes\Depends;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
@@ -63,6 +64,7 @@ class MenuFactoryTypeTest extends EntityKernelTestBase {
    * @covers ::create
    * @depends testCreate
    */
+  #[Depends('testCreate')]
   public function testCreateTwice(): void {
     $this->testCreate();
     $menu = $this->menuFactoryTypeResolver->create((object) [
