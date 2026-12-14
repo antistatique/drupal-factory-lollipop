@@ -28,6 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ci(gitlab): always run the next minor Drupal version
 - docs(gitlab-ci): refresh outdated Drupal versions in comments
 - ci: stop testing Drupal 11.0 and 11.1, no longer supported by paragraphs
+- style(test): import the classes covered by the CoversClass and CoversMethod attributes
 
 ### Removed
 - ci: remove PhpDeprecationDetector (phpdd) job, tool and docs

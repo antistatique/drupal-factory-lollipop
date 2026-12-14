@@ -2,6 +2,9 @@
 
 namespace Drupal\Tests\factory_lollipop_test\Kernel;
 
+use Drupal\factory_lollipop\FixtureFactory;
+use Drupal\factory_lollipop\FactoryType\MediaTypeFactoryType;
+use Drupal\factory_lollipop\FactoryType\EntityFieldFactoryType;
 use Drupal\file\Entity\File as EntityFile;
 use Drupal\media\MediaInterface;
 use Drupal\media\Plugin\media\Source\File;
@@ -16,12 +19,12 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  * @group factory_lollipop
  * @group factory_lollipop_example
  */
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'loadDefinitions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'define')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'create')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MediaTypeFactoryType::class, 'create')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'association')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\EntityFieldFactoryType::class, 'create')]
+#[CoversMethod(FixtureFactory::class, 'loadDefinitions')]
+#[CoversMethod(FixtureFactory::class, 'define')]
+#[CoversMethod(FixtureFactory::class, 'create')]
+#[CoversMethod(MediaTypeFactoryType::class, 'create')]
+#[CoversMethod(FixtureFactory::class, 'association')]
+#[CoversMethod(EntityFieldFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[Group('factory_lollipop_example')]
 #[RunTestsInSeparateProcesses]

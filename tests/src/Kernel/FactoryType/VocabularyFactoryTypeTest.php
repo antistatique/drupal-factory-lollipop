@@ -15,8 +15,8 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\VocabularyFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\VocabularyFactoryType::class, 'create')]
+#[CoversClass(VocabularyFactoryType::class)]
+#[CoversMethod(VocabularyFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class VocabularyFactoryTypeTest extends EntityKernelTestBase {

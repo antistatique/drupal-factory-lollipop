@@ -2,6 +2,8 @@
 
 namespace Drupal\Tests\factory_lollipop_test\Kernel;
 
+use Drupal\factory_lollipop\FixtureFactory;
+use Drupal\factory_lollipop\FactoryType\UserFactoryType;
 use Drupal\Tests\factory_lollipop\Kernel\LollipopKernelTestBase;
 use Drupal\user\Entity\Role;
 use Drupal\user\Entity\User;
@@ -16,10 +18,10 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  * @group factory_lollipop
  * @group factory_lollipop_example
  */
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'loadDefinitions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'define')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'create')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\UserFactoryType::class, 'create')]
+#[CoversMethod(FixtureFactory::class, 'loadDefinitions')]
+#[CoversMethod(FixtureFactory::class, 'define')]
+#[CoversMethod(FixtureFactory::class, 'create')]
+#[CoversMethod(UserFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[Group('factory_lollipop_example')]
 #[RunTestsInSeparateProcesses]

@@ -22,8 +22,8 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\EntityFieldFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\EntityFieldFactoryType::class, 'create')]
+#[CoversClass(EntityFieldFactoryType::class)]
+#[CoversMethod(EntityFieldFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class EntityFieldFactoryTypeTest extends EntityKernelTestBase {

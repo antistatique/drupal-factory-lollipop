@@ -15,9 +15,9 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\Resolver\ChainFactoryTypeResolver::class)]
-#[CoversMethod(\Drupal\factory_lollipop\Resolver\ChainFactoryTypeResolver::class, 'addResolver')]
-#[CoversMethod(\Drupal\factory_lollipop\Resolver\ChainFactoryTypeResolver::class, 'getResolvers')]
+#[CoversClass(ChainFactoryTypeResolver::class)]
+#[CoversMethod(ChainFactoryTypeResolver::class, 'addResolver')]
+#[CoversMethod(ChainFactoryTypeResolver::class, 'getResolvers')]
 #[Group('factory_lollipop')]
 class ChainFactoryTypeResolverTest extends UnitTestCase {
 

@@ -16,15 +16,15 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FixtureFactory::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'create')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'define')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'getDefinitions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'getDefinition')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'getDefaultOptions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'getType')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'association')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'sequence')]
+#[CoversClass(FixtureFactory::class)]
+#[CoversMethod(FixtureFactory::class, 'create')]
+#[CoversMethod(FixtureFactory::class, 'define')]
+#[CoversMethod(FixtureFactory::class, 'getDefinitions')]
+#[CoversMethod(FixtureFactory::class, 'getDefinition')]
+#[CoversMethod(FixtureFactory::class, 'getDefaultOptions')]
+#[CoversMethod(FixtureFactory::class, 'getType')]
+#[CoversMethod(FixtureFactory::class, 'association')]
+#[CoversMethod(FixtureFactory::class, 'sequence')]
 #[Group('factory_lollipop')]
 class FixtureFactoryTest extends UnitTestCase {
 

@@ -2,6 +2,8 @@
 
 namespace Drupal\Tests\factory_lollipop_test\Kernel;
 
+use Drupal\factory_lollipop\FixtureFactory;
+use Drupal\factory_lollipop\FactoryType\MediaFactoryType;
 use Drupal\Core\Language\LanguageInterface;
 use Drupal\media\MediaInterface;
 use Drupal\Tests\factory_lollipop\Kernel\LollipopKernelTestBase;
@@ -15,11 +17,11 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  * @group factory_lollipop
  * @group factory_lollipop_example
  */
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'loadDefinitions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'define')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'association')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'create')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MediaFactoryType::class, 'create')]
+#[CoversMethod(FixtureFactory::class, 'loadDefinitions')]
+#[CoversMethod(FixtureFactory::class, 'define')]
+#[CoversMethod(FixtureFactory::class, 'association')]
+#[CoversMethod(FixtureFactory::class, 'create')]
+#[CoversMethod(MediaFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[Group('factory_lollipop_example')]
 #[RunTestsInSeparateProcesses]

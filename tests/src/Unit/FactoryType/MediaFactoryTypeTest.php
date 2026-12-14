@@ -13,9 +13,9 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\MediaFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MediaFactoryType::class, 'shouldApply')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MediaFactoryType::class, 'create')]
+#[CoversClass(MediaFactoryType::class)]
+#[CoversMethod(MediaFactoryType::class, 'shouldApply')]
+#[CoversMethod(MediaFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 class MediaFactoryTypeTest extends UnitTestCase {
 

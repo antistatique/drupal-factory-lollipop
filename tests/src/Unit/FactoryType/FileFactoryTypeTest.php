@@ -17,8 +17,8 @@ use Prophecy\PhpUnit\ProphecyTrait;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\FileFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\FileFactoryType::class, 'shouldApply')]
+#[CoversClass(FileFactoryType::class)]
+#[CoversMethod(FileFactoryType::class, 'shouldApply')]
 #[Group('factory_lollipop')]
 class FileFactoryTypeTest extends UnitTestCase {
 

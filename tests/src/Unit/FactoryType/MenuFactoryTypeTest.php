@@ -13,8 +13,8 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\MenuFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MenuFactoryType::class, 'shouldApply')]
+#[CoversClass(MenuFactoryType::class)]
+#[CoversMethod(MenuFactoryType::class, 'shouldApply')]
 #[Group('factory_lollipop')]
 class MenuFactoryTypeTest extends UnitTestCase {
 

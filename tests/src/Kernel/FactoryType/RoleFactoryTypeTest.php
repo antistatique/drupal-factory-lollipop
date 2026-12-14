@@ -15,8 +15,8 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\RoleFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\RoleFactoryType::class, 'create')]
+#[CoversClass(RoleFactoryType::class)]
+#[CoversMethod(RoleFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class RoleFactoryTypeTest extends EntityKernelTestBase {
