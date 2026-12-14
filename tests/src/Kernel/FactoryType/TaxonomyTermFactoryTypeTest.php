@@ -9,6 +9,7 @@ use Drupal\taxonomy\Entity\Vocabulary;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\CoversMethod;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\Depends;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
@@ -71,6 +72,7 @@ class TaxonomyTermFactoryTypeTest extends EntityKernelTestBase {
    * @covers ::create
    * @depends testCreate
    */
+  #[Depends('testCreate')]
   public function testCreateTwice(): void {
     $this->testCreate([
       'tid' => 1,
