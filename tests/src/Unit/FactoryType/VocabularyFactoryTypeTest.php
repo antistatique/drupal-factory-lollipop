@@ -13,8 +13,8 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\VocabularyFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\VocabularyFactoryType::class, 'shouldApply')]
+#[CoversClass(VocabularyFactoryType::class)]
+#[CoversMethod(VocabularyFactoryType::class, 'shouldApply')]
 #[Group('factory_lollipop')]
 class VocabularyFactoryTypeTest extends UnitTestCase {
 

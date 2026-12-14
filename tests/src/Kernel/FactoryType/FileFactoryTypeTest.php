@@ -19,8 +19,8 @@ use Prophecy\PhpUnit\ProphecyTrait;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\FileFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\FileFactoryType::class, 'create')]
+#[CoversClass(FileFactoryType::class)]
+#[CoversMethod(FileFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class FileFactoryTypeTest extends EntityKernelTestBase {

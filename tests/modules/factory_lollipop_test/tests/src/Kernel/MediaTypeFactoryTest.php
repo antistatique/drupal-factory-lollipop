@@ -2,6 +2,8 @@
 
 namespace Drupal\Tests\factory_lollipop_test\Kernel;
 
+use Drupal\factory_lollipop\FixtureFactory;
+use Drupal\factory_lollipop\FactoryType\MediaTypeFactoryType;
 use Drupal\media\Entity\MediaType;
 use Drupal\media\MediaTypeInterface;
 use Drupal\media\Plugin\media\Source\Image;
@@ -16,10 +18,10 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  * @group factory_lollipop
  * @group factory_lollipop_example
  */
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'loadDefinitions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'define')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'create')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MediaTypeFactoryType::class, 'create')]
+#[CoversMethod(FixtureFactory::class, 'loadDefinitions')]
+#[CoversMethod(FixtureFactory::class, 'define')]
+#[CoversMethod(FixtureFactory::class, 'create')]
+#[CoversMethod(MediaTypeFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[Group('factory_lollipop_example')]
 #[RunTestsInSeparateProcesses]

@@ -17,8 +17,8 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\MediaFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MediaFactoryType::class, 'create')]
+#[CoversClass(MediaFactoryType::class)]
+#[CoversMethod(MediaFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class MediaFactoryTypeTest extends EntityKernelTestBase {

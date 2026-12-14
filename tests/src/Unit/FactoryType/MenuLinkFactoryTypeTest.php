@@ -13,9 +13,9 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\MenuLinkFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MenuLinkFactoryType::class, 'shouldApply')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MenuLinkFactoryType::class, 'create')]
+#[CoversClass(MenuLinkFactoryType::class)]
+#[CoversMethod(MenuLinkFactoryType::class, 'shouldApply')]
+#[CoversMethod(MenuLinkFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 class MenuLinkFactoryTypeTest extends UnitTestCase {
 

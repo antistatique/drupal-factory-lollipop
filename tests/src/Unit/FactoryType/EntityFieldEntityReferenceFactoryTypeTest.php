@@ -13,9 +13,9 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\EntityFieldEntityReferenceFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\EntityFieldEntityReferenceFactoryType::class, 'shouldApply')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\EntityFieldEntityReferenceFactoryType::class, 'create')]
+#[CoversClass(EntityFieldEntityReferenceFactoryType::class)]
+#[CoversMethod(EntityFieldEntityReferenceFactoryType::class, 'shouldApply')]
+#[CoversMethod(EntityFieldEntityReferenceFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 class EntityFieldEntityReferenceFactoryTypeTest extends UnitTestCase {
 

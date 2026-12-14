@@ -14,8 +14,8 @@ use PHPUnit\Framework\Attributes\Group;
  * @group factory_lollipop
  * @group factory_lollipop_paragraphs
  */
-#[CoversClass(\Drupal\factory_lollipop_paragraphs\FactoryType\ParagraphFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop_paragraphs\FactoryType\ParagraphFactoryType::class, 'shouldApply')]
+#[CoversClass(ParagraphFactoryType::class)]
+#[CoversMethod(ParagraphFactoryType::class, 'shouldApply')]
 #[Group('factory_lollipop')]
 #[Group('factory_lollipop_paragraphs')]
 class ParagraphFactoryTypeTest extends UnitTestCase {

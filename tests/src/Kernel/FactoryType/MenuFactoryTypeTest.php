@@ -14,8 +14,8 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\MenuFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MenuFactoryType::class, 'create')]
+#[CoversClass(MenuFactoryType::class)]
+#[CoversMethod(MenuFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class MenuFactoryTypeTest extends EntityKernelTestBase {

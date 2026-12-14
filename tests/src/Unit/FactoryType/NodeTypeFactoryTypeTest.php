@@ -13,8 +13,8 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\NodeTypeFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\NodeTypeFactoryType::class, 'shouldApply')]
+#[CoversClass(NodeTypeFactoryType::class)]
+#[CoversMethod(NodeTypeFactoryType::class, 'shouldApply')]
 #[Group('factory_lollipop')]
 class NodeTypeFactoryTypeTest extends UnitTestCase {
 

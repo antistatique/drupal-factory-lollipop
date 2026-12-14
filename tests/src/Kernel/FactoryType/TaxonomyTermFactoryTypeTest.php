@@ -17,8 +17,8 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\TaxonomyTermFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\TaxonomyTermFactoryType::class, 'create')]
+#[CoversClass(TaxonomyTermFactoryType::class)]
+#[CoversMethod(TaxonomyTermFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class TaxonomyTermFactoryTypeTest extends EntityKernelTestBase {

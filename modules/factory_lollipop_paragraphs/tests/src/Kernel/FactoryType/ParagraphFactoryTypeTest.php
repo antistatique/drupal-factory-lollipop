@@ -16,8 +16,8 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  * @group factory_lollipop
  * @group factory_lollipop_paragraphs
  */
-#[CoversClass(\Drupal\factory_lollipop_paragraphs\FactoryType\ParagraphFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop_paragraphs\FactoryType\ParagraphFactoryType::class, 'create')]
+#[CoversClass(ParagraphFactoryType::class)]
+#[CoversMethod(ParagraphFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[Group('factory_lollipop_paragraphs')]
 #[RunTestsInSeparateProcesses]

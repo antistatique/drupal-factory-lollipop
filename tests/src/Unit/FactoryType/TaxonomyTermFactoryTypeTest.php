@@ -13,9 +13,9 @@ use PHPUnit\Framework\Attributes\Group;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\TaxonomyTermFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\TaxonomyTermFactoryType::class, 'shouldApply')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\TaxonomyTermFactoryType::class, 'create')]
+#[CoversClass(TaxonomyTermFactoryType::class)]
+#[CoversMethod(TaxonomyTermFactoryType::class, 'shouldApply')]
+#[CoversMethod(TaxonomyTermFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 class TaxonomyTermFactoryTypeTest extends UnitTestCase {
 

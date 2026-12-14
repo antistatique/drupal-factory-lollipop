@@ -2,6 +2,8 @@
 
 namespace Drupal\Tests\factory_lollipop_test\Kernel;
 
+use Drupal\factory_lollipop\FixtureFactory;
+use Drupal\factory_lollipop\FactoryType\MenuLinkFactoryType;
 use Drupal\Core\Url;
 use Drupal\menu_link_content\Entity\MenuLinkContent;
 use Drupal\menu_link_content\MenuLinkContentInterface;
@@ -17,10 +19,10 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  * @group factory_lollipop
  * @group factory_lollipop_example
  */
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'loadDefinitions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'define')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'create')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MenuLinkFactoryType::class, 'create')]
+#[CoversMethod(FixtureFactory::class, 'loadDefinitions')]
+#[CoversMethod(FixtureFactory::class, 'define')]
+#[CoversMethod(FixtureFactory::class, 'create')]
+#[CoversMethod(MenuLinkFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[Group('factory_lollipop_example')]
 #[RunTestsInSeparateProcesses]

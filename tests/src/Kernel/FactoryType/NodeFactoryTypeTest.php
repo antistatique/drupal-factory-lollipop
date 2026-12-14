@@ -17,8 +17,8 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FactoryType\NodeFactoryType::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\NodeFactoryType::class, 'create')]
+#[CoversClass(NodeFactoryType::class)]
+#[CoversMethod(NodeFactoryType::class, 'create')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class NodeFactoryTypeTest extends EntityKernelTestBase {

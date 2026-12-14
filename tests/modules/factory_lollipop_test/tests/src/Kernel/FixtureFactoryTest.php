@@ -2,6 +2,7 @@
 
 namespace Drupal\Tests\factory_lollipop_test\Kernel;
 
+use Drupal\factory_lollipop\FixtureFactory;
 use Drupal\Tests\factory_lollipop\Kernel\LollipopKernelTestBase;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\CoversMethod;
@@ -14,10 +15,10 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  * @group factory_lollipop
  * @group factory_lollipop_example
  */
-#[CoversClass(\Drupal\factory_lollipop\FixtureFactory::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'loadAllDefinitions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'getDefinitions')]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'loadDefinitions')]
+#[CoversClass(FixtureFactory::class)]
+#[CoversMethod(FixtureFactory::class, 'loadAllDefinitions')]
+#[CoversMethod(FixtureFactory::class, 'getDefinitions')]
+#[CoversMethod(FixtureFactory::class, 'loadDefinitions')]
 #[Group('factory_lollipop')]
 #[Group('factory_lollipop_example')]
 #[RunTestsInSeparateProcesses]

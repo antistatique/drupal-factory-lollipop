@@ -2,6 +2,20 @@
 
 namespace Drupal\Tests\factory_lollipop\Kernel\FactoryType;
 
+use Drupal\factory_lollipop\FixtureFactory;
+use Drupal\factory_lollipop\FactoryType\NodeTypeFactoryType;
+use Drupal\factory_lollipop\FactoryType\NodeFactoryType;
+use Drupal\factory_lollipop\FactoryType\VocabularyFactoryType;
+use Drupal\factory_lollipop\FactoryType\TaxonomyTermFactoryType;
+use Drupal\factory_lollipop\FactoryType\FileFactoryType;
+use Drupal\factory_lollipop\FactoryType\MediaTypeFactoryType;
+use Drupal\factory_lollipop\FactoryType\MediaFactoryType;
+use Drupal\factory_lollipop\FactoryType\UserFactoryType;
+use Drupal\factory_lollipop\FactoryType\RoleFactoryType;
+use Drupal\factory_lollipop\FactoryType\MenuFactoryType;
+use Drupal\factory_lollipop\FactoryType\MenuLinkFactoryType;
+use Drupal\factory_lollipop\FactoryType\EntityFieldFactoryType;
+use Drupal\factory_lollipop\FactoryType\EntityFieldEntityReferenceFactoryType;
 use Drupal\KernelTests\Core\Entity\EntityKernelTestBase;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\CoversMethod;
@@ -13,21 +27,21 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
  *
  * @group factory_lollipop
  */
-#[CoversClass(\Drupal\factory_lollipop\FixtureFactory::class)]
-#[CoversMethod(\Drupal\factory_lollipop\FixtureFactory::class, 'association')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\NodeTypeFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\NodeFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\VocabularyFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\TaxonomyTermFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\FileFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MediaTypeFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MediaFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\UserFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\RoleFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MenuFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\MenuLinkFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\EntityFieldFactoryType::class, 'getIdentifier')]
-#[CoversMethod(\Drupal\factory_lollipop\FactoryType\EntityFieldEntityReferenceFactoryType::class, 'getIdentifier')]
+#[CoversClass(FixtureFactory::class)]
+#[CoversMethod(FixtureFactory::class, 'association')]
+#[CoversMethod(NodeTypeFactoryType::class, 'getIdentifier')]
+#[CoversMethod(NodeFactoryType::class, 'getIdentifier')]
+#[CoversMethod(VocabularyFactoryType::class, 'getIdentifier')]
+#[CoversMethod(TaxonomyTermFactoryType::class, 'getIdentifier')]
+#[CoversMethod(FileFactoryType::class, 'getIdentifier')]
+#[CoversMethod(MediaTypeFactoryType::class, 'getIdentifier')]
+#[CoversMethod(MediaFactoryType::class, 'getIdentifier')]
+#[CoversMethod(UserFactoryType::class, 'getIdentifier')]
+#[CoversMethod(RoleFactoryType::class, 'getIdentifier')]
+#[CoversMethod(MenuFactoryType::class, 'getIdentifier')]
+#[CoversMethod(MenuLinkFactoryType::class, 'getIdentifier')]
+#[CoversMethod(EntityFieldFactoryType::class, 'getIdentifier')]
+#[CoversMethod(EntityFieldEntityReferenceFactoryType::class, 'getIdentifier')]
 #[Group('factory_lollipop')]
 #[RunTestsInSeparateProcesses]
 class FixtureFactoryTest extends EntityKernelTestBase {
